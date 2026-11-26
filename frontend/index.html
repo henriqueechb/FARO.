@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#172c25">
+
+    <title>FARO — Na dúvida, siga os fatos.</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="pular-conteudo" href="#conteudo">
+        Ir para o conteúdo principal
+    </a>
+
+    <header class="cabecalho">
+        <div class="cabecalho-interno">
+            <div class="marca">faro<span>.</span></div>
+            <p>Informação e cidadania</p>
+        </div>
+    </header>
+
+    <main class="container" id="conteudo">
+
+        <section class="introducao">
+            <p class="etiqueta">
+                Informação confiável, ao seu alcance
+            </p>
+
+            <h1>Na dúvida, siga os fatos.</h1>
+
+            <p>
+                Recebeu uma mensagem e não sabe se é verdadeira?
+                O FARO ajuda você a verificar informações eleitorais
+                de forma simples e acessível.
+            </p>
+        </section>
+
+        <section class="verificacao" aria-labelledby="titulo-verificacao">
+
+            <h2 id="titulo-verificacao">
+                Vamos verificar uma informação?
+            </h2>
+
+            <form id="form-verificacao">
+
+                <label for="mensagem">
+                    Digite ou cole a mensagem que você recebeu.
+                </label>
+
+                <textarea
+                    id="mensagem"
+                    name="mensagem"
+                    rows="5"
+                    minlength="3"
+                    placeholder="Escreva sua mensagem aqui..."
+                    aria-describedby="orientacao"
+                    required
+                ></textarea>
+
+                <p id="orientacao" class="orientacao">
+                    Não envie senhas, documentos ou dados pessoais.
+                </p>
+
+                <button type="submit" id="btn-verificar">
+                    Verificar informação
+                </button>
+
+            </form>
+
+            <p id="status" role="status" aria-atomic="true"></p>
+
+        </section>
+
+        <section id="resultado" aria-labelledby="titulo-resultado" hidden>
+
+            <p class="etiqueta">Análise FARO</p>
+
+            <h2 id="titulo-resultado" tabindex="-1">
+                Resultado da verificação
+            </h2>
+
+            <p id="classificacao"></p>
+
+            <div class="bloco-resultado">
+                <h3>Entenda a informação</h3>
+                <p id="explicacao"></p>
+            </div>
+
+            <div class="bloco-resultado">
+                <h3>Origem da informação</h3>
+                <p id="rastro"></p>
+            </div>
+
+            <div class="bloco-resultado">
+                <h3>Fontes para consulta</h3>
+                <ul id="fontes"></ul>
+            </div>
+
+            <div class="acoes">
+                <button type="button" id="btn-ouvir">
+                    Ouvir explicação
+                </button>
+
+                <button type="button" id="btn-compartilhar">
+                    Compartilhar resultado
+                </button>
+
+                <button type="button" id="btn-nova">
+                    Verificar outra informação
+                </button>
+            </div>
+
+            <p id="status-resultado" role="status" aria-atomic="true"></p>
+
+        </section>
+
+        <section class="como-funciona" aria-labelledby="titulo-como">
+
+            <h2 id="titulo-como">Como o FARO funciona?</h2>
+
+            <div class="etapas">
+
+                <article class="etapa">
+                    <span class="numero" aria-hidden="true">01</span>
+                    <h3>Verifique</h3>
+                    <p>Envie uma informação que deixou você em dúvida.</p>
+                </article>
+
+                <article class="etapa">
+                    <span class="numero" aria-hidden="true">02</span>
+                    <h3>Entenda</h3>
+                    <p>Receba uma explicação e consulte as evidências disponíveis.</p>
+                </article>
+
+                <article class="etapa">
+                    <span class="numero" aria-hidden="true">03</span>
+                    <h3>Compartilhe</h3>
+                    <p>Ajude outras pessoas a terem acesso à informação.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <aside class="transparencia">
+            <h2>Informação com responsabilidade</h2>
+
+            <p>
+                O FARO utiliza inteligência artificial como apoio
+                à consulta de uma base de checagens.
+                Quando não existem evidências suficientes,
+                informa que não foi possível confirmar a mensagem.
+            </p>
+
+            <p>
+                Consulte as fontes e tire suas próprias conclusões.
+            </p>
+        </aside>
+
+    </main>
+
+    <footer>
+        <div class="marca">faro<span>.</span></div>
+
+        <p>O direito à informação não tem idade.</p>
+
+        <p class="rodape-secundario">
+            Informação acessível para todos.
+        </p>
+    </footer>
+
+</body>
+</html>

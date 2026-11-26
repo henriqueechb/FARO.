@@ -1,0 +1,34 @@
+
+[
+    {
+        "id": "FARO-001",
+        "afirmacao": "Quem não votar vai perder a aposentadoria.",
+        "palavras_chave": [
+            "votar",
+            "voto",
+            "eleição",
+            "aposentadoria",
+            "aposentado",
+            "inss"
+        ],
+        "variacoes": [
+            "Se eu não votar vou perder minha aposentadoria?",
+            "Quem não votar perde o benefício do INSS?",
+            "Idosos precisam votar para continuar recebendo aposentadoria?"
+        ],
+        "classificacao": "Falsa",
+        "explicacao": "Você não perde sua aposentadoria por deixar de votar. Votar é apenas uma das formas de realizar a prova de vida. O INSS também utiliza outras informações para confirmar que você está vivo. Em caso de dúvida, ligue para o número 135.",
+        "rastro": "A origem da mensagem não foi identificada. O INSS esclareceu essa questão em publicação oficial de 19 de outubro de 2026.",
+        "fontes": [
+            {
+                "nome": "INSS - Esclarecimento sobre voto e prova de vida",
+                "url": "https://www.gov.br/inss/pt-br/assuntos/noticias/voto-no-segundo-turno-tambem-vale-como-prova-de-vida-no-inss"
+            },
+            {
+                "nome": "Constituição Federal - Artigo 14",
+                "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+            }
+        ],
+        "revisado": true
+    }
+]
